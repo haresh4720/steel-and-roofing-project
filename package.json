@@ -1,0 +1,35 @@
+{
+  "name": "sri-velan-steels-roofing-portal",
+  "version": "1.0.0",
+  "description": "Web-Based Portal for Steel and Roofing Product Management — Sri Velan Steels and Roofing",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "init-db": "node server/db/init.js",
+    "seed": "node server/db/seed.js",
+    "seed:reset": "node server/db/seed.js --reset"
+  },
+  "keywords": [
+    "steel",
+    "roofing",
+    "quotation",
+    "express",
+    "sqlite",
+    "bootstrap5"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.4.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.2"
+  }
+}

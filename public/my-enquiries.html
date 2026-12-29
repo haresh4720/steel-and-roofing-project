@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Enquiries — Sri Velan Steels and Roofing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="/css/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div id="svs-header"></div>
+
+  <section class="svs-page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb small mb-2">
+          <li class="breadcrumb-item"><a href="/index.html">Home</a></li>
+          <li class="breadcrumb-item active">My Enquiries</li>
+        </ol>
+      </nav>
+      <h1 class="fw-bold">My Enquiries & Status Tracker</h1>
+      <p class="mb-0 text-white-50">Track all your quotations, bulk orders, custom-size requests, and admin replies in real time.</p>
+    </div>
+  </section>
+
+  <main class="py-4 py-md-5">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+        <div class="btn-group btn-group-sm" role="group" aria-label="Filter enquiry type">
+          <button type="button" class="btn btn-navy active js-my-filter" data-type="">All</button>
+          <button type="button" class="btn btn-outline-navy js-my-filter" data-type="quotation">Quotations</button>
+          <button type="button" class="btn btn-outline-navy js-my-filter" data-type="bulk_order">Bulk Orders</button>
+          <button type="button" class="btn btn-outline-navy js-my-filter" data-type="custom_size">Custom Size</button>
+        </div>
+        <a href="/request-quote.html" class="btn btn-orange btn-sm"><i class="bi bi-plus-lg me-1"></i>New Quotation</a>
+      </div>
+
+      <div id="myEnquiriesList">
+        <div class="text-center py-5"><div class="spinner-border text-primary" role="status"></div></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="svs-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/enquiries.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compare Products — Sri Velan Steels and Roofing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="/css/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div id="svs-header"></div>
+
+  <section class="svs-page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb small mb-2">
+          <li class="breadcrumb-item"><a href="/index.html">Home</a></li>
+          <li class="breadcrumb-item active">Compare Products</li>
+        </ol>
+      </nav>
+      <h1 class="fw-bold">Side-by-Side Product Comparison</h1>
+      <p class="mb-0 text-white-50">Compare up to 3 steel & roofing products on price, thickness, grade, length, and availability.</p>
+    </div>
+  </section>
+
+  <main class="py-4 py-md-5">
+    <div class="container">
+      <div class="svs-card p-3 mb-4">
+        <div class="row g-2 align-items-end">
+          <div class="col-md-8">
+            <label for="compareAddSelect" class="form-label small fw-semibold mb-1">Add a Product to Compare (max 3)</label>
+            <select class="form-select" id="compareAddSelect">
+              <option value="">Select a product...</option>
+            </select>
+          </div>
+          <div class="col-md-2">
+            <button type="button" class="btn btn-orange w-100" id="compareAddBtn"><i class="bi bi-plus-lg me-1"></i>Add</button>
+          </div>
+          <div class="col-md-2">
+            <button type="button" class="btn btn-outline-danger w-100" id="compareClearBtn">Clear All</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="compareTableWrap">
+        <div class="text-center py-5"><div class="spinner-border text-primary" role="status"></div></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="svs-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/compare.js"></script>
+</body>
+</html>

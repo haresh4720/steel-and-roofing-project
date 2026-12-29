@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database & journal files
+server/db/*.db
+server/db/*.db-shm
+server/db/*.db-wal
+server/db/*.sqlite
+server/db/*.sqlite3
+
+# Uploaded runtime files (keep folder via .gitkeep)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Build / cache / test artifacts
+dist/
+build/
+coverage/
+.cache/
+tmp/
+temp/
+
+# Logs & temporary files
+logs/
+*.log
+npm-debug.log*
+*.tmp
+*.bak
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

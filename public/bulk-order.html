@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bulk Order Enquiry — Sri Velan Steels and Roofing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="/css/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div id="svs-header"></div>
+
+  <section class="svs-page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb small mb-2">
+          <li class="breadcrumb-item"><a href="/index.html">Home</a></li>
+          <li class="breadcrumb-item active">Bulk Order Enquiry</li>
+        </ol>
+      </nav>
+      <h1 class="fw-bold">Bulk Order Enquiry</h1>
+      <p class="mb-0 text-white-50">Special mill-direct rates for industrial sheds, warehouses, contractors & bus body builders.</p>
+    </div>
+  </section>
+
+  <main class="py-4 py-md-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="svs-card p-4">
+            <div class="alert alert-warning small d-none" id="authPromptBox">
+              Please <a href="/login.html?next=/bulk-order.html" class="fw-bold alert-link">log in</a> or <a href="/register.html" class="fw-bold alert-link">register</a> to submit a bulk order enquiry.
+            </div>
+            <form id="enquiryForm" data-enquiry-type="bulk_order">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h2 class="h6 fw-bold mb-0">1. Bulk Material List</h2>
+                <button type="button" class="btn btn-sm btn-outline-navy" id="addEnqItemBtn"><i class="bi bi-plus-lg me-1"></i>Add Product</button>
+              </div>
+              <div id="enqItemsList" class="d-flex flex-column gap-2 mb-4"></div>
+
+              <h2 class="h6 fw-bold mb-3 border-top pt-3">2. Delivery & Schedule</h2>
+              <div class="row g-3">
+                <div class="col-md-7">
+                  <label for="enqLocation" class="form-label small fw-semibold">Delivery Location *</label>
+                  <input type="text" class="form-control" id="enqLocation" required placeholder="e.g., Perundurai Industrial Estate, Erode" />
+                </div>
+                <div class="col-md-5">
+                  <label for="enqReqDate" class="form-label small fw-semibold">Required Delivery Date *</label>
+                  <input type="date" class="form-control" id="enqReqDate" required />
+                </div>
+                <div class="col-md-4">
+                  <label for="enqName" class="form-label small fw-semibold">Contact Name *</label>
+                  <input type="text" class="form-control" id="enqName" required />
+                </div>
+                <div class="col-md-4">
+                  <label for="enqPhone" class="form-label small fw-semibold">Phone Number *</label>
+                  <input type="tel" class="form-control" id="enqPhone" required />
+                </div>
+                <div class="col-md-4">
+                  <label for="enqEmail" class="form-label small fw-semibold">Email *</label>
+                  <input type="email" class="form-control" id="enqEmail" required />
+                </div>
+                <div class="col-12">
+                  <label for="enqMessage" class="form-label small fw-semibold">Project Notes / Unloading / Freight Preference</label>
+                  <textarea class="form-control" id="enqMessage" rows="3" placeholder="Share tonnage details, phased delivery schedule, or GST billing info..."></textarea>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <button type="submit" class="btn btn-orange btn-lg px-4" id="submitEnqBtn">
+                  <i class="bi bi-truck me-2"></i>Submit Bulk Order Enquiry
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="svs-card p-4">
+            <h3 class="h6 fw-bold mb-3">Why Order in Bulk with SVS?</h3>
+            <ul class="small text-secondary d-flex flex-column gap-2 ps-3 mb-0">
+              <li>Volume discounts on PPGI sheets, MS pipes, structural beams & Fe 550D TMT bars.</li>
+              <li>Dedicated vehicle dispatch across Karur, Erode, Namakkal & Tiruppur.</li>
+              <li>Computerized weighbridge slips & GST tax invoices included.</li>
+              <li>Priority stock reservation for multi-stage shed construction.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="svs-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/enquiries.js"></script>
+</body>
+</html>

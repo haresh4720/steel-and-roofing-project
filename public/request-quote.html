@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request Quotation — Sri Velan Steels and Roofing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="/css/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div id="svs-header"></div>
+
+  <section class="svs-page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb small mb-2">
+          <li class="breadcrumb-item"><a href="/index.html">Home</a></li>
+          <li class="breadcrumb-item active">Request Quotation</li>
+        </ol>
+      </nav>
+      <h1 class="fw-bold">Request a Quotation</h1>
+      <p class="mb-0 text-white-50">Select products, enter required quantities, and get a formal INR quote from our Karur sales desk.</p>
+    </div>
+  </section>
+
+  <main class="py-4 py-md-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="svs-card p-4">
+            <div class="alert alert-warning small d-none" id="authPromptBox">
+              Please <a href="/login.html?next=/request-quote.html" class="fw-bold alert-link">log in</a> or <a href="/register.html" class="fw-bold alert-link">register</a> to submit a quotation and track its status online.
+            </div>
+            <form id="enquiryForm" data-enquiry-type="quotation">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h2 class="h6 fw-bold mb-0">1. Products & Quantities</h2>
+                <button type="button" class="btn btn-sm btn-outline-navy" id="addEnqItemBtn"><i class="bi bi-plus-lg me-1"></i>Add Product</button>
+              </div>
+              <div id="enqItemsList" class="d-flex flex-column gap-2 mb-4"></div>
+
+              <h2 class="h6 fw-bold mb-3 border-top pt-3">2. Your Contact Details</h2>
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <label for="enqName" class="form-label small fw-semibold">Full Name *</label>
+                  <input type="text" class="form-control" id="enqName" required />
+                </div>
+                <div class="col-md-4">
+                  <label for="enqPhone" class="form-label small fw-semibold">Phone Number *</label>
+                  <input type="tel" class="form-control" id="enqPhone" required />
+                </div>
+                <div class="col-md-4">
+                  <label for="enqEmail" class="form-label small fw-semibold">Email *</label>
+                  <input type="email" class="form-control" id="enqEmail" required />
+                </div>
+                <div class="col-12">
+                  <label for="enqLocation" class="form-label small fw-semibold">Delivery Site / City (Optional)</label>
+                  <input type="text" class="form-control" id="enqLocation" placeholder="e.g., Kovai Road, Karur" />
+                </div>
+                <div class="col-12">
+                  <label for="enqMessage" class="form-label small fw-semibold">Additional Notes / Colour / Cut Requirements</label>
+                  <textarea class="form-control" id="enqMessage" rows="3" placeholder="Mention preferred sheet colour, thickness, pipe gauge, or delivery notes..."></textarea>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <button type="submit" class="btn btn-orange btn-lg px-4" id="submitEnqBtn">
+                  <i class="bi bi-send me-2"></i>Submit Quotation Request
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="svs-card p-4 bg-navy text-white border-0">
+            <h3 class="h6 fw-bold text-white mb-3"><i class="bi bi-info-circle text-orange me-2"></i>How It Works</h3>
+            <ol class="small text-white-50 ps-3 d-flex flex-column gap-2 mb-0">
+              <li>Pick one or more products with your estimated quantity.</li>
+              <li>Submit to receive a unique reference number (<code>SVS-2026-XXXX</code>).</li>
+              <li>Our sales desk checks current mill stock and replies with a formal INR quote.</li>
+              <li>Track every update live under <a href="/my-enquiries.html" class="text-orange">My Enquiries</a>.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="svs-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/layout.js"></script>
+  <script src="/js/enquiries.js"></script>
+</body>
+</html>
